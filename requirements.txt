@@ -1,0 +1,7 @@
+textual
+numpy==1.26.4
+pyaudio
+pydub
+sounddevice
+openai
+spotipy
